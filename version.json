@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "2.4.1",
-  "apk": "https://aka.doubaocdn.com/s/URrvQZJ8oj",
-  "sha256": "8a6ecd739ed15f121f8bf1d0665c97ba7889cb26e7c18d2401be8e0200e8fd9a",
+  "versionCode": 20,
+  "versionName": "2.5.0",
+  "apk": "https://aka.doubaocdn.com/s/kD3zlkxHMf",
+  "sha256": "fdb83afd93f074b12828246170688b7c9527923b69f53f7991563c09280b3ef5",
   "published": "2026-12-04",
-  "notes": "v2.4.1\n· 修复「检查更新」误报已是最新：同时向 jsDelivr（不带分支名/带@main 两种缓存键）、fastly、gcore、ghproxy、raw.githubusercontent、api.github.com 取清单，取版本号最高的一份\n· 其余与 2.4.0 一致（备注右置、月历格子固定高度、重复日程、Excel 导入导出）"
+  "notes": "v2.5.0\n· 右上角菜单的「导入日程 / 导出日程」合并为一项「导入 / 导出」，点开后可选择导出或导入 Excel\n· 检查更新时在等待框里加了提示：会同时向多个镜像确认，无更新或大版本更新时耗时更长\n· 更新检查新增 ghfast 镜像"
 }
