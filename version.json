@@ -1,8 +1,8 @@
 {
   "versionCode": 19,
   "versionName": "2.4.1",
-  "apk": "https://aka.doubaocdn.com/s/w7qyPSX3U0",
-  "sha256": "b1832ee5172278fc257cad8ff4bca7bea388a914b838b827f3043446de0e35b2",
+  "apk": "https://aka.doubaocdn.com/s/URrvQZJ8oj",
+  "sha256": "8a6ecd739ed15f121f8bf1d0665c97ba7889cb26e7c18d2401be8e0200e8fd9a",
   "published": "2026-12-04",
-  "notes": "v2.4.1\n· 修复「检查最新版本」误报已是最新：更新检查改为同时向 gcore/fastly jsDelivr、ghproxy、raw.githubusercontent、api.github.com 多个镜像取清单，取版本号最高的一份，不再被单个 CDN 节点的滞后缓存卡住\n· 其余功能与 2.4.0 一致（备注右置、月历格子固定高度、重复日程、Excel 导入导出）"
+  "notes": "v2.4.1\n· 修复「检查更新」误报已是最新：同时向 jsDelivr（不带分支名/带@main 两种缓存键）、fastly、gcore、ghproxy、raw.githubusercontent、api.github.com 取清单，取版本号最高的一份\n· 其余与 2.4.0 一致（备注右置、月历格子固定高度、重复日程、Excel 导入导出）"
 }
