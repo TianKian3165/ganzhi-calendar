@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
+  "versionCode": 10,
   "versionName": "2.2.2",
-  "apk": "https://aka.doubaocdn.com/s/E61y2pWiOd",
-  "sha256": "54e11c53a56e1d4caedf98121d0e3b204863e1d67c55f90b82f8d3b7bc2d3175",
+  "apk": "https://aka.doubaocdn.com/s/Zw4GmCaHeD",
+  "sha256": "987d8e14fb9016f1fa9d12eb4907f02dda6cb9714d11c1f5397ffa72f77dfab4",
   "published": "2026-12-03",
-  "notes": "v2.2.2\n· 图标换成白底日历纸 + 红色表头，去掉天秤\n· 应用名称改为「日历」，桌面组件同步改叫 日历 · 今日 / 日历 · 月历"
+  "notes": "v2.2.2（build 10）\n· 日历纵向滚动改为平移画布，滑动过程不再每帧重新布局、也不再重建整窗，消除卡顿\n· 图标改为白纸 + 红色「日历」+ 右下翻页折角\n· 应用名称改为「日历」"
 }
