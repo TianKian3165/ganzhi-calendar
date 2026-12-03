@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "2.2.3",
-  "apk": "https://aka.doubaocdn.com/s/kmfnQeplWK",
-  "sha256": "60b5f2093cd9fe26041c9f357f5f68238ab83d51d4d7d2aa167067d2aa7b42ec",
-  "published": "2026-12-03",
-  "notes": "v2.2.3\n· 图标回到红表头日历纸：白纸上原来的九点位置改为红色「日历」两字，去掉翻页折角"
+  "versionCode": 12,
+  "versionName": "2.3.0",
+  "apk": "https://aka.doubaocdn.com/s/pXJTKwEdeD",
+  "sha256": "2542a8bdf08c031873a238931485d287ee012992d5bb096a63f83577e8652dfb",
+  "published": "2026-12-04",
+  "notes": "v2.3.0\n· 月历改为整月翻页：上下拖动带出相邻月份，松手按离哪个月更近自动吸附停靠\n· 只画当月日期，上月尾巴与下月开头留空，不再出现上个月最后几天混进本月\n· 拖动与吸附过程不再重建视图，只有停靠后才生成下一轮月份页，滑动明显跟手\n· 拖到一半时顶栏年月会跟着切到更近的那个月\n· 图标为红表头日历纸 + 红色「日历」"
 }
