@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "2.2.2",
-  "apk": "https://aka.doubaocdn.com/s/Zw4GmCaHeD",
-  "sha256": "987d8e14fb9016f1fa9d12eb4907f02dda6cb9714d11c1f5397ffa72f77dfab4",
+  "versionCode": 11,
+  "versionName": "2.2.3",
+  "apk": "https://aka.doubaocdn.com/s/kmfnQeplWK",
+  "sha256": "60b5f2093cd9fe26041c9f357f5f68238ab83d51d4d7d2aa167067d2aa7b42ec",
   "published": "2026-12-03",
-  "notes": "v2.2.2（build 10）\n· 日历纵向滚动改为平移画布，滑动过程不再每帧重新布局、也不再重建整窗，消除卡顿\n· 图标改为白纸 + 红色「日历」+ 右下翻页折角\n· 应用名称改为「日历」"
+  "notes": "v2.2.3\n· 图标回到红表头日历纸：白纸上原来的九点位置改为红色「日历」两字，去掉翻页折角"
 }
