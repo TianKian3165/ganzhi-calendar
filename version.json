@@ -1,7 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "2.4.0",
-  "apk": "https://aka.doubaocdn.com/s/qAvOUROrAN",
-  "sha256": "e57c59a9693feee4e28ace21919c2b9c943ff2d4f7bbb80b1005772cadac95db",
+  "versionCode": 19,
+  "versionName": "2.4.1",
+  "apk": "https://aka.doubaocdn.com/s/w7qyPSX3U0",
+  "sha256": "b1832ee5172278fc257cad8ff4bca7bea388a914b838b827f3043446de0e35b2",
   "published": "2026-12-04",
-  "notes": "v2.4.0\n· 日程卡片：备注改到标题右侧同一行，不再占卡片下方；备注支持在场地上方显示地点\n· 月历格子高度固定，切换有日程/无日程的日子不再忽高忽低；每天下方只显示一条日程标题，当天多条则显示灰色省略号（与个人/工作/生日三色区分）\n· 新建/编辑日程新增「重复」：每N天/周/月/年，或每周同星期、每月同日、每年同月日；可设生成次数，并选是否往前铺；标题或备注自动带「第N次」\n· 生日分类默认按每年重复 0～100 岁，标题自动变成「××的N岁生日」，也支持向前追溯到出生那年\n· 右上角菜单新增导入/导出：导出为 xlsx（日期/结束日期/全天/开始/结束/标题/备注/地点/分类/提醒），可从同样格式的 xlsx 导入（也兼容 Excel 另存的文件）"
+  "notes": "v2.4.1\n· 修复「检查最新版本」误报已是最新：更新检查改为同时向 gcore/fastly jsDelivr、ghproxy、raw.githubusercontent、api.github.com 多个镜像取清单，取版本号最高的一份，不再被单个 CDN 节点的滞后缓存卡住\n· 其余功能与 2.4.0 一致（备注右置、月历格子固定高度、重复日程、Excel 导入导出）"
+}
