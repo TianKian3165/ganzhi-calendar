@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
+  "versionCode": 30,
   "versionName": "3.0.2",
-  "apk": "https://aka.doubaocdn.com/s/qX7d9Op9ge",
-  "apkEnc": "NwU5CQCswVrZ4GpXe+7wF7gLJKsgCt5QiztgDkwDqx959OE1pU4BNKmbNZljC9kM",
-  "sha256": "1880b9e125ac274f7de87eeda9807c991b46df4bbad9b8eee61f753ea157722c",
+  "apk": "https://aka.doubaocdn.com/s/bgcKRbqUGj",
+  "apkEnc": "NwU5CQCswVrZ4GpXe+7wF1/5i1WJ3LgmhLPNrlTLbyZhpdi9JMU3iGZ2FHXWXCAw",
+  "sha256": "60ceb16beac079d4517cd5f4a1f553a1c031d6114f200839398d9d81f32ee7f4",
   "published": "2026-12-05",
-  "notes": "v3.0.2 (build 29)\n· 读取系统日历改为一键全部导入，不再让人挑选；导入不了的条目会列出来\n· 导入的日程备注统一加一行「导入自系统日历」\n· 检查更新显示进度条，八个镜像改为并发请求，明显变快\n· 检查更新前先确认「安装未知应用」权限，没有就先提醒并跳转申请\n· 更新地址改为密文存放"
+  "notes": "v3.0.2 (build 30)\n· 读取系统日历改为一键全部导入，不再让人挑选；导入不了的条目会列出来\n· 读不到时改用全表扫描再试一次，仍不行才回退系统的 Instances\n· 导入的日程备注统一加一行「导入自系统日历」\n· 检查更新显示进度条，多个镜像并发请求，明显变快\n· 检查更新前先确认「安装未知应用」权限，没有就先提醒并跳转申请\n· 更新地址改为密文存放"
 }
