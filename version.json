@@ -1,9 +1,9 @@
 {
   "versionCode": 29,
   "versionName": "3.0.2",
-  "apk": "https://aka.doubaocdn.com/s/xLboIYyNhJ",
-  "apkEnc": "NwU5CQCswVrZ4GpXe+7wF1pneiiYw46n0+ZdialEtSjzF5QUavcFBziaTqGtbMe2",
-  "sha256": "62c6c9eb02c6c67a5deff5b0da5c2852f97346107bf61e5e9b965934bdb5b355",
+  "apk": "https://aka.doubaocdn.com/s/WDJAPkt8Vj",
+  "apkEnc": "NwU5CQCswVrZ4GpXe+7wF+sKhrCtlUOFS3YwJzPup/7W2OEx4F/4siSKvEOlVwt9",
+  "sha256": "04eed08f7f4a0561533541f4b6ed2334e582b408a652aab41a1d9c2af7fea065",
   "published": "2026-12-05",
   "notes": "v3.0.2 (build 29)\n· 读取系统日历改为一键全部导入，不再让人挑选；导入不了的条目会列出来\n· 导入的日程备注统一加一行「导入自系统日历」\n· 检查更新显示进度条，八个镜像改为并发请求，明显变快\n· 检查更新前先确认「安装未知应用」权限，没有就先提醒并跳转申请\n· 更新地址改为密文存放"
 }
