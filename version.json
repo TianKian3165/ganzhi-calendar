@@ -1,8 +1,9 @@
 {
-  "versionCode": 28,
-  "versionName": "3.0.1",
-  "apk": "https://aka.doubaocdn.com/s/T86IsG5unO",
-  "sha256": "f7c1ea5f752cac09df632aaf8ed17b286eff462245d764176b1f6bc0f01aa572",
+  "versionCode": 29,
+  "versionName": "3.0.2",
+  "apk": "https://aka.doubaocdn.com/s/xqRPGMXf0U",
+  "apkEnc": "NwU5CQCswVrZ4GpXe+7wF7P1MCjYlfKWqiNF85zWfiLDKANKcfZx6CzoCqVFwpiH",
+  "sha256": "0b6231b71ca3a5abf4a4fe2b1cf0ba6f5995d8f4fbda97a2877f5a916be8116e",
   "published": "2026-12-05",
-  "notes": "v3.0.1 (build 28)\n· 读取系统日历改为全量读取：1949-01-01 至 2099-12-31，不再按 30/400 天窗口和可写权限过滤\n· 系统日历里带 RRULE 的重复日程也能读出来，一条系列只列一次，按重复日程处理\n· 系统生日日历（含通讯录生日）的条目导入后进「生日」分类，个人/工作等其他日历进「普通」\n· 修复读取列表一直显示「没有可读取的日程」"
+  "notes": "v3.0.2 (build 29)\n· 读取系统日历改为一键全部导入，不再让人挑选；导入不了的条目会列出来\n· 导入的日程备注统一加一行「导入自系统日历」\n· 检查更新显示进度条，八个镜像改为并发请求，明显变快\n· 检查更新前先确认「安装未知应用」权限，没有就先提醒并跳转申请\n· 更新地址改为密文存放"
 }
