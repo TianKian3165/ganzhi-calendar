@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "3.0.12",
-  "apkEnc": "NwU5CQCswVrZ4GpXe+7wF6sBkbcIIxXK7+QH1vxHLnSiigIifkptaHPTQmcAB/eX",
-  "sha256": "eaf5044460d6a019aa49b43dd7e16b57d223a14ea638db19b7b2042ed0a57af2",
+  "versionCode": 41,
+  "versionName": "3.0.13",
+  "apkEnc": "NwU5CQCswVrZ4GpXe+7wF3o1TXuJVGiqMwMde4f9y/03IR2QML62X9yn/JNARdpS",
+  "sha256": "59baa3adb704ff38bd2e30536ef1cc0a2e9c0a9491d629d34debe3b7e0a35f76",
   "published": "2026-12-05",
-  "notes": "v3.0.12 (build 40)\n· 生日换算法：不再解析日程里存的日期，直接取这个生日日程在系统日历里第一次出现的那一天，把这天的农历日期当作这个人的生日（那天就是 0 岁）\n· 闰月跟着那一天走：那天在闰月，生辰就显示「农历2004年闰二月初一」，日期只在真有闰月的年份出现\n· 诊断（设置 → 诊断：生日原始数据）新增「首次出现=… → 农历X年X月X日」，能直接看到系统给的第一天\n"
+  "notes": "v3.0.13 (build 41)\n· 打开生日日程（不管第几岁那条），「日期」显示的是出生日：农历2003年正月初一 / 公历2003年2月1日\n· 生日日程的日期不再可点改（避免改坏整个系列）\n· 系统日历里已经删掉的生日（系统已无任何一天）不再出现在读取列表\n· 系统日历里同一件事存在两条一模一样的（同标题同日期，如重复的上巳节、磕头）只导入一条\n"
 }
