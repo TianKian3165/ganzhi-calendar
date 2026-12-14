@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkEnc": "NwU5CQCswVrZ4GpXe+7wFwAqzvcunad41azQSMBPCFW9M2/DJeN7AxwM3FQDNNsG",
-  "sha256": "c4cc25d29539ea99485a05e106249297b1fa30a2b9eea373b499f74bc5b5dbd2",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkEnc": "NwU5CQCswVrZ4GpXe+7wF4x6Y4dbCGUu5GYWJu3neXje/YoONRIiz5eTGamPkXrd",
+  "sha256": "0055de218cb0ffc49170bf238a8ff052126ba73a38791646e7211b50a16c26aa",
   "published": "2026-12-15",
-  "notes": "v1.0.1（build 2）\n· 打卡界面右上角新增「公历 / 佛历」切换：切到佛历后，月份年份按泰国佛历纪年显示（公历 + 543），例如 2569年12月\n· 只改显示不动数据：打卡、日程、农历干支、宜忌仍按原设定计算，切回公历完全一致\n· 选择会记住，下次打开还是这个纪年"
+  "notes": "v1.0.2（build 3）\n· 公历 / 佛历 切换挪到主界面右上角「打卡」左边，平时在这里切\n· 打卡界面那枚切换也保留，两处状态同步：哪边切，另一边跟着变\n· 佛历只改年份显示（公历 + 543），例如 2569/12；日程、打卡、农历干支、宜忌仍按原设定计算，切回公历完全一致\n· 选择会记住，下次打开还是这个纪年"
 }
